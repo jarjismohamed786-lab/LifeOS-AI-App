@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS AI",
+  "description": "A clean, premium full-stack AI-powered life operating system. Includes a Life Coach Wisdom Advisor, Productivity Planner, Habit Streak Tracker, ATS Resume Builder, Mock Interview Coach, Study Assistant, and Document Auditor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
